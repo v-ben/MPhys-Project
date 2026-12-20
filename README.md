@@ -5,6 +5,8 @@ The goal: use deep learning to quickly predict whether a potential supersymmetri
 
 Final results: the neural network (NN) trained for the EWKino dataset can categorise 45% of unseen models as excluded or not excluded whilst incorrectly categorising fewer than 1% of models. The NN trained for the Bino dataset can categorise 29% of unseen models whilst staying below 1% error. Together, this corresponds to saving over 150,000 hours of compute time on the LHC computing grid (roughly 20 hours per model).
 
+![Comparison of true and predicted mean CLs in bins of sparticle masses, and their difference](plots/CLs_predictor_performance/4l_128n_75e_MAE_plots/heatmaps/mean_CLs_true_pred_diff.png)
+
 # Targets
 - [x] Create model that predicts DM relic density better than random sampling of target range
 - [x] Reduce MAE to below 25% of mean absolute target error
